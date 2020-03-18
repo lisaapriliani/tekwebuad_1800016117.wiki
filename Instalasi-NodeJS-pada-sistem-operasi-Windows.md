@@ -11,6 +11,8 @@ NodeJS adalah perangkat lunak yang didesain untuk mengembangkan aplikasi berbasi
 2. Versi yang digunakan adalah versi 10
 3. System type : 64bit operating system
 
+Sekian semoga bermanfaat, dan selamat mencoba !
+
 
 ## Langkah-langkah untuk melakukan istalasi NodeJS pada sistem operasi komputer Anda.
 1. Mengunduh installer NodeJS, dengan mengakses ke halaman https://nodejs.org/en/download/ lalu pilih paket untuk windows installer / sesuai OS yang digunakan. YAng saya gunakan adalah Windows 64bit.
