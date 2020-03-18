@@ -11,7 +11,6 @@ NodeJS adalah perangkat lunak yang didesain untuk mengembangkan aplikasi berbasi
 2. Versi yang digunakan adalah versi 10
 3. System type : 64bit operating system
 
-Sekian semoga bermanfaat, dan selamat mencoba !
 
 
 ## Langkah-langkah untuk melakukan istalasi NodeJS pada sistem operasi komputer Anda.
@@ -29,6 +28,8 @@ Sekian semoga bermanfaat, dan selamat mencoba !
    Hasilnya akan seperti dibawah ini
 ![versi dan npm](https://user-images.githubusercontent.com/62320758/76929994-0909f300-6918-11ea-866f-681ecd5056a8.PNG)
 
+
+Sekian semoga bermanfaat, dan selamat mencoba !
 
 
 
