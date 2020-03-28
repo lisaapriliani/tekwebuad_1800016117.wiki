@@ -7,7 +7,10 @@ Angular JS memiliki onsep MVC (Model, View, Control) meskipun dengan cara yang b
 
 # Cara menginstall Angular JS
 
+
 1. Buat halaman sederhana yang berisi :
+
+
    ![html](https://user-images.githubusercontent.com/62320758/77819147-2a829000-710b-11ea-832a-059461533de0.PNG)
    ![Capture PNG](https://user-images.githubusercontent.com/62320758/77819160-3e2df680-710b-11ea-9ebc-36e683f37822.PNG)
 
@@ -22,6 +25,8 @@ Pastikan telah terinstall node js dikomputer anda.
    ![cek versi angular](https://user-images.githubusercontent.com/62320758/77819065-a3351c80-710a-11ea-8181-cdff37f5685c.PNG)
 
 4. Lalu buat folder baru dengan menuliskan perintah ng new Tekweb1800016117
-   
+  
+  ![cek tekweb](https://user-images.githubusercontent.com/62320758/77819251-ffe50700-710b-11ea-91d9-dab0639ef72b.PNG)
+
 
 5. 
