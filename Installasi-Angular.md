@@ -26,7 +26,7 @@ Pastikan telah terinstall node js dikomputer anda.
 
 4. Lalu buat folder baru dengan menuliskan perintah ng new Tekweb1800016117
   
-  ![cek tekweb](https://user-images.githubusercontent.com/62320758/77819251-ffe50700-710b-11ea-91d9-dab0639ef72b.PNG)
+   ![cek tekweb](https://user-images.githubusercontent.com/62320758/77819251-ffe50700-710b-11ea-91d9-dab0639ef72b.PNG)
 
 
 5. 
