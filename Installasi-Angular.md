@@ -29,4 +29,5 @@ Pastikan telah terinstall node js dikomputer anda.
    ![cek tekweb](https://user-images.githubusercontent.com/62320758/77819251-ffe50700-710b-11ea-91d9-dab0639ef72b.PNG)
 
 
-5. 
+5. Setelah itu kita panggil / search alamat http://localhost:4200/ di web browser pc lalu akan muncul hasil seperti berikut
+   ![localhost](https://user-images.githubusercontent.com/62320758/77819342-be089080-710c-11ea-8294-53af87f987f9.PNG)
