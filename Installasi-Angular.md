@@ -15,6 +15,7 @@ Angular JS memiliki onsep MVC (Model, View, Control) meskipun dengan cara yang b
    ![Capture PNG](https://user-images.githubusercontent.com/62320758/77819160-3e2df680-710b-11ea-9ebc-36e683f37822.PNG)
 
 Pastikan telah terinstall node js dikomputer anda.
+
 2. Install angular melalui cmd atau angular.io
    saya mendownload melalui cmd dengan cara klik windows+R lalu ketik CMD 
    lalu ketik npm install -g @angular/cli
