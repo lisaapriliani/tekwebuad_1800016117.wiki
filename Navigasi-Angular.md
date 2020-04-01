@@ -34,6 +34,10 @@ Pastikan PC anda telah terinstall nodejs,angular, dan git.
 ![hal2prak2](https://user-images.githubusercontent.com/62320758/78169075-11673f80-747b-11ea-8c41-7c48830904f9.PNG)
 ![hal3prak3](https://user-images.githubusercontent.com/62320758/78169086-13c99980-747b-11ea-9829-08ca722a7f0b.PNG)
 
+![git init](https://user-images.githubusercontent.com/62320758/78169544-c1d54380-747b-11ea-954a-9592875a755c.PNG)
+![git status](https://user-images.githubusercontent.com/62320758/78169557-c568ca80-747b-11ea-8fc8-2fb8dcd93a5d.PNG)
+
+
 
 
 
