@@ -10,5 +10,8 @@ Pastikan PC anda telah terinstall nodejs,angular, dan git.
 
 3. Lalu buka **app-routing.module.ts .** tampilannya sepertiberikut :
    ![(3) app-rouitng-module-ts](https://user-images.githubusercontent.com/62320758/78166852-a9fbc080-7477-11ea-88c5-4cf23685fd4f.PNG)
+   ![(4)+app-routing-module-ts](https://user-images.githubusercontent.com/62320758/78168313-ea5c3e00-7479-11ea-9a85-2cbb0b3d06d2.PNG)
 
-4. 
+4. Setelah itu buat path seperti berikut ini :
+   
+
