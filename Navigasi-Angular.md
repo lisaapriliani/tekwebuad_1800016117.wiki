@@ -18,10 +18,7 @@ Pastikan PC anda telah terinstall nodejs,angular, dan git.
 5. Lalu buka halaman utama yang telah kita buat.
 ![(6)](https://user-images.githubusercontent.com/62320758/78168817-bfbeb500-747a-11ea-9d88-c7a748f6885a.PNG)
 
-6. Tambahkan 
-   {<li><a href="" routerLink="/praktikum1">Praktikum 1</a></li>}
-   {<li><a href="" routerLink="/praktikum2">Praktikum 2</a></li>}
-   {<li><a href="" routerLink="/praktikum3">Praktikum 3</a></li>}
+6. Tambahkan routerLink
 
    seperti tampilan berikut : 
 
