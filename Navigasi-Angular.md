@@ -43,9 +43,13 @@ Pastikan PC anda telah terinstall nodejs,angular, dan git.
    ![kembali](https://user-images.githubusercontent.com/62320758/78169418-8cc8f100-747b-11ea-8592-456529609ab4.PNG)
 
 
+10. Lakukan push ke github, 
+   ![git init](https://user-images.githubusercontent.com/62320758/78169544-c1d54380-747b-11ea-954a-9592875a755c.PNG)
+   ![git status](https://user-images.githubusercontent.com/62320758/78169557-c568ca80-747b-11ea-8fc8-2fb8dcd93a5d.PNG)
 
-![git init](https://user-images.githubusercontent.com/62320758/78169544-c1d54380-747b-11ea-954a-9592875a755c.PNG)
-![git status](https://user-images.githubusercontent.com/62320758/78169557-c568ca80-747b-11ea-8fc8-2fb8dcd93a5d.PNG)
+11. Tampilannya akan seperti berikut
+    ![FIX](https://user-images.githubusercontent.com/62320758/78177047-aec87080-7487-11ea-89e2-870a8c13897d.PNG)
+
 
 
 
